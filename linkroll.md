@@ -1,4 +1,5 @@
 # What I'm looking at, in little particular order...
+- Code: [More **model comparisons...**](https://artificialanalysis.ai/#intelligence)
 - Code: [GW Coders' Slack server.](https://gwucoders.slack.com/)
 - Code: [MAC in a **terminal?**](https://github.com/govijr/terminal-mac)
 - Code: [Ollama model **ranking.**](https://benchlm.ai/best/ollama-models)
