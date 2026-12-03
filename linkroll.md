@@ -1,4 +1,5 @@
 # What I'm looking at, in little particular order...
+- Code: [A framework for creating **specifications** to feed to an LLM.](https://openspec.dev/)
 - Code: [More **model comparisons...**](https://artificialanalysis.ai/#intelligence)
 - Code: [GW Coders' Slack server.](https://gwucoders.slack.com/)
 - Code: [MAC in a **terminal?**](https://github.com/govijr/terminal-mac)
@@ -228,6 +229,7 @@
 
 ---
 
+- Rabbithole: [**Color** without pigment.](https://www.sciencealert.com/scientists-invented-a-new-kind-of-paint-with-no-pigment-and-it-weighs-almost-nothing)
 - Rabbithole: [**War of the poems!** Terrance Winch VS Dog Lang!](https://craic-headpoetry.blogspot.com/2026/10/the-war-of-poems-doug-langs-americans.html?sc=1793144478121#c6888266881284885967)
 - Rabbithole: [Ryan's discussion of **AI harnesses for research.**](https://ryanrwatkins.github.io/LLM_research_guides/science-harnesses.html)
 - Rabbithole: [Cory Doctorow lectuture: **The Future of the Tech Crisis**](https://iai.tv/video/the-future-of-the-tech-crisis)
