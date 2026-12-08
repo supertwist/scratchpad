@@ -274,6 +274,7 @@
 
 ---
 
+- Book: [**Sleeping Beaties,** by David Byrne.]
 - Book: [New fav bookstore, **Perimeter!**](https://www.perimeterbooks.com/)
 - Book: [**The Space Behind the Face,** by Robert Wilson.](https://robertwilson.com/news/2026/11/3/memoir-launch)
 - Book: [**Washington, A Life,** by Ron Chernow.](https://ronchernow.com/washington/)
