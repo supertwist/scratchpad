@@ -274,6 +274,7 @@
 
 ---
 
+- Book: [**The Demon-Haunted World,** by Carl Sagan](https://en.wikipedia.org/wiki/The_Demon-Haunted_World)
 - Book: [**Sleeping Beaties,** by David Byrne.](https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/)
 - Book: [New fav bookstore, **Perimeter!**](https://www.perimeterbooks.com/)
 - Book: [**The Space Behind the Face,** by Robert Wilson.](https://robertwilson.com/news/2026/11/3/memoir-launch)
