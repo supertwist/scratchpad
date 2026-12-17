@@ -274,6 +274,8 @@
 
 ---
 
+- Book: [**How To Write a Thesis,** by  Umberto Eco, Caterina Mongiat Farina, Geoff Farina.](https://direct.mit.edu/books/book/3426/How-to-Write-a-Thesis)
+- Book: [**The Passenger,** by Cormac MacCarthy.](https://en.wikipedia.org/wiki/The_Passenger_(McCarthy_novel))
 - Book: [**The Demon-Haunted World,** by Carl Sagan](https://en.wikipedia.org/wiki/The_Demon-Haunted_World)
 - Book: [**Sleeping Beaties,** by David Byrne.](https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/)
 - Book: [New fav bookstore, **Perimeter!**](https://www.perimeterbooks.com/)
