@@ -274,6 +274,7 @@
 
 ---
 
+- Book: [**The Years With Ross,** by James Thurber.](https://archive.org/details/yearswithross0000thur/mode/2up)
 - Book: [**How To Write a Thesis,** by  Umberto Eco, Caterina Mongiat Farina, Geoff Farina.](https://direct.mit.edu/books/book/3426/How-to-Write-a-Thesis)
 - Book: [**The Passenger,** by Cormac MacCarthy.](https://en.wikipedia.org/wiki/The_Passenger_(McCarthy_novel))
 - Book: [**The Demon-Haunted World,** by Carl Sagan](https://en.wikipedia.org/wiki/The_Demon-Haunted_World)
